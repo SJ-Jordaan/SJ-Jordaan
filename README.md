@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-11-30.svg" width="840" alt="Survey bulletin: NANTHYQUIO PRIME, class: Violet Archive. Inhabitants: none, officially. Advisory: Bring a jacket. And a second, smaller jacket.">
+  <img src="planets/archive/2026-12-01.svg" width="840" alt="Survey bulletin: QUYXVIOLKOS-IX, class: Ice Cathedral. Inhabitants: an unknown number of small, damp dragons who trade exclusively in compliments. Advisory: Do not feed the weather.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·

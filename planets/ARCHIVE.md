@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 18 | 2026-12-01 | [**QUYXVIOLKOS-IX**](archive/2026-12-01.svg) | Ice Cathedral | `FILED` |
 | 17 | 2026-11-30 | [**NANTHYQUIO PRIME**](archive/2026-11-30.svg) | Violet Archive | `LOST AGAIN` |
 | 16 | 2026-11-29 | [**HEETHTHAXGLY-IV**](archive/2026-11-29.svg) | Ice Cathedral | `PENDING VIBES CHECK` |
 | 15 | 2026-11-28 | [**AAESVUR**](archive/2026-11-28.svg) | Gas Giant | `QUARANTINED` |
