@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-01.svg" width="840" alt="Survey bulletin: QUYXVIOLKOS-IX, class: Ice Cathedral. Inhabitants: an unknown number of small, damp dragons who trade exclusively in compliments. Advisory: Do not feed the weather.">
+  <img src="planets/archive/2026-12-02.svg" width="840" alt="Survey bulletin: ORYXZALXAUM-VIII, class: Fungal Ocean. Inhabitants: none, officially. Advisory: Safe for tourism, unsafe for sincerity.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
