@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 21 | 2026-12-04 | [**PRITHTUX-III**](archive/2026-12-04.svg) | Chrome Sea | `DENIED` |
 | 19 | 2026-12-02 | [**ORYXZALXAUM-VIII**](archive/2026-12-02.svg) | Fungal Ocean | `CLASSIFIED` |
 | 18 | 2026-12-01 | [**QUYXVIOLKOS-IX**](archive/2026-12-01.svg) | Ice Cathedral | `FILED` |
 | 17 | 2026-11-30 | [**NANTHYQUIO PRIME**](archive/2026-11-30.svg) | Violet Archive | `LOST AGAIN` |
