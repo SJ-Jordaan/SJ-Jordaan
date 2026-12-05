@@ -138,5 +138,12 @@
   "name": "PRITHTUX-III",
   "class": "Chrome Sea",
   "stamp": "DENIED"
+ },
+ {
+  "date": "2026-12-05",
+  "bulletin": 22,
+  "name": "LAEDRAEM-IX",
+  "class": "Lava Garden",
+  "stamp": "FILED"
  }
 ]
