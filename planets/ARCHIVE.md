@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 23 | 2026-12-06 | [**THYPRAEL-VIII**](archive/2026-12-06.svg) | Violet Archive | `QUARANTINED` |
 | 22 | 2026-12-05 | [**LAEDRAEM-IX**](archive/2026-12-05.svg) | Lava Garden | `FILED` |
 | 21 | 2026-12-04 | [**PRITHTUX-III**](archive/2026-12-04.svg) | Chrome Sea | `DENIED` |
 | 19 | 2026-12-02 | [**ORYXZALXAUM-VIII**](archive/2026-12-02.svg) | Fungal Ocean | `CLASSIFIED` |

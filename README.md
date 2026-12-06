@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-05.svg" width="840" alt="Survey bulletin: LAEDRAEM-IX, class: Lava Garden. Inhabitants: roughly a dozen glass herons who migrate north once per century, then apologise. Advisory: No advisory issued. That is what worries us.">
+  <img src="planets/archive/2026-12-06.svg" width="840" alt="Survey bulletin: THYPRAEL-VIII, class: Violet Archive. Inhabitants: a quiet majority of glass herons, presumed friendly. Advisory: The gravity is fine. The vibes are not.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
