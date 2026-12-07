@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 24 | 2026-12-07 | [**BRUNAOM 664B**](archive/2026-12-07.svg) | Pebble (Disputed) | `DENIED` |
 | 23 | 2026-12-06 | [**THYPRAEL-VIII**](archive/2026-12-06.svg) | Violet Archive | `QUARANTINED` |
 | 22 | 2026-12-05 | [**LAEDRAEM-IX**](archive/2026-12-05.svg) | Lava Garden | `FILED` |
 | 21 | 2026-12-04 | [**PRITHTUX-III**](archive/2026-12-04.svg) | Chrome Sea | `DENIED` |
