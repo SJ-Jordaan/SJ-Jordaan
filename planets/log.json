@@ -159,5 +159,12 @@
   "name": "BRUNAOM 664B",
   "class": "Pebble (Disputed)",
   "stamp": "DENIED"
+ },
+ {
+  "date": "2026-12-08",
+  "bulletin": 25,
+  "name": "TUMZER-V",
+  "class": "Coral Shelf",
+  "stamp": "CLASSIFIED"
  }
 ]
