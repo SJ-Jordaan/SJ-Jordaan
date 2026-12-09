@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-08.svg" width="840" alt="Survey bulletin: TUMZER-V, class: Coral Shelf. Inhabitants: too many moth-priests who know what you did. Advisory: Avoid the southern continent; it is listening.">
+  <img src="planets/archive/2026-12-09.svg" width="840" alt="Survey bulletin: THULBRAVEEM PRIME, class: Glass Desert. Inhabitants: too many lichen accountants who have unionised. Advisory: Landing is permitted. Leaving is under review.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
