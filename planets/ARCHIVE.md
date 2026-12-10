@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 27 | 2026-12-10 | [**LIOVOMPREX-VI**](archive/2026-12-10.svg) | Violet Archive | `LOST AGAIN` |
 | 26 | 2026-12-09 | [**THULBRAVEEM PRIME**](archive/2026-12-09.svg) | Glass Desert | `APPROVED` |
 | 25 | 2026-12-08 | [**TUMZER-V**](archive/2026-12-08.svg) | Coral Shelf | `CLASSIFIED` |
 | 24 | 2026-12-07 | [**BRUNAOM 664B**](archive/2026-12-07.svg) | Pebble (Disputed) | `DENIED` |

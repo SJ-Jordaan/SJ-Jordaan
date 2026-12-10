@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-09.svg" width="840" alt="Survey bulletin: THULBRAVEEM PRIME, class: Glass Desert. Inhabitants: too many lichen accountants who have unionised. Advisory: Landing is permitted. Leaving is under review.">
+  <img src="planets/archive/2026-12-10.svg" width="840" alt="Survey bulletin: LIOVOMPREX-VI, class: Violet Archive. Inhabitants: a single enormous hand that sneezes once per decade, rearranging the continents. Advisory: Do not make eye contact with the moon.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
