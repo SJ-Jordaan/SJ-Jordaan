@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-10.svg" width="840" alt="Survey bulletin: LIOVOMPREX-VI, class: Violet Archive. Inhabitants: a single enormous hand that sneezes once per decade, rearranging the continents. Advisory: Do not make eye contact with the moon.">
+  <img src="planets/archive/2026-12-11.svg" width="840" alt="Survey bulletin: NAURBRAUX MINOR, class: Coral Shelf. Inhabitants: none, officially. Advisory: Do not make eye contact with the moon.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
