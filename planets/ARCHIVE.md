@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 30 | 2026-12-13 | [**BRERTHEETHPRAE PRIME**](archive/2026-12-13.svg) | Glass Desert | `CLASSIFIED` |
 | 29 | 2026-12-12 | [**XAUROROX PRIME**](archive/2026-12-12.svg) | Cloud Kingdom | `DO NOT LAND` |
 | 28 | 2026-12-11 | [**NAURBRAUX MINOR**](archive/2026-12-11.svg) | Coral Shelf | `FILED` |
 | 27 | 2026-12-10 | [**LIOVOMPREX-VI**](archive/2026-12-10.svg) | Violet Archive | `LOST AGAIN` |
