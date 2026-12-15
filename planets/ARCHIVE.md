@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 32 | 2026-12-15 | [**DREMTAUQUAE**](archive/2026-12-15.svg) | Violet Archive | `CLASSIFIED` |
 | 31 | 2026-12-14 | [**DRIOTHION 188B**](archive/2026-12-14.svg) | Ink Planet | `UNDER REVIEW` |
 | 30 | 2026-12-13 | [**BRERTHEETHPRAE PRIME**](archive/2026-12-13.svg) | Glass Desert | `CLASSIFIED` |
 | 29 | 2026-12-12 | [**XAUROROX PRIME**](archive/2026-12-12.svg) | Cloud Kingdom | `DO NOT LAND` |
