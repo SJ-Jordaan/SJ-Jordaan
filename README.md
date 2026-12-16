@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-15.svg" width="840" alt="Survey bulletin: DREMTAUQUAE, class: Violet Archive. Inhabitants: a single enormous accordion that sneezes once per decade, rearranging the continents. Advisory: Do not feed the weather.">
+  <img src="planets/archive/2026-12-16.svg" width="840" alt="Survey bulletin: PRUGLEEX MINOR, class: Iron Swamp. Inhabitants: none, officially. Advisory: Time passes differently here. Set your watch to &#x27;vaguely&#x27;.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
