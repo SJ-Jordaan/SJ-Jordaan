@@ -222,5 +222,12 @@
   "name": "PRUGLEEX MINOR",
   "class": "Iron Swamp",
   "stamp": "HABITABLE (TECHNICALLY)"
+ },
+ {
+  "date": "2026-12-17",
+  "bulletin": 34,
+  "name": "SETHY-II",
+  "class": "Moss World",
+  "stamp": "QUARANTINED"
  }
 ]
