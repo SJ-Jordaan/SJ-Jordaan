@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-17.svg" width="840" alt="Survey bulletin: SETHY-II, class: Moss World. Inhabitants: several hundred glass herons who build cathedrals out of their own echoes. Advisory: The locals will try to give you a hat. Accept the hat.">
+  <img src="planets/archive/2026-12-18.svg" width="840" alt="Survey bulletin: ZIMVAHAE, class: Iron Swamp. Inhabitants: none, officially. Advisory: Landing is permitted. Leaving is under review.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·

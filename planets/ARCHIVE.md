@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 35 | 2026-12-18 | [**ZIMVAHAE**](archive/2026-12-18.svg) | Iron Swamp | `PENDING VIBES CHECK` |
 | 34 | 2026-12-17 | [**SETHY-II**](archive/2026-12-17.svg) | Moss World | `QUARANTINED` |
 | 33 | 2026-12-16 | [**PRUGLEEX MINOR**](archive/2026-12-16.svg) | Iron Swamp | `HABITABLE (TECHNICALLY)` |
 | 32 | 2026-12-15 | [**DREMTAUQUAE**](archive/2026-12-15.svg) | Violet Archive | `CLASSIFIED` |

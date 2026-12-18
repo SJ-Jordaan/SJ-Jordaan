@@ -229,5 +229,12 @@
   "name": "SETHY-II",
   "class": "Moss World",
   "stamp": "QUARANTINED"
+ },
+ {
+  "date": "2026-12-18",
+  "bulletin": 35,
+  "name": "ZIMVAHAE",
+  "class": "Iron Swamp",
+  "stamp": "PENDING VIBES CHECK"
  }
 ]
