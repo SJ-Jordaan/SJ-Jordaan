@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 37 | 2026-12-20 | [**THIOTEEXU 506B**](archive/2026-12-20.svg) | Gas Giant | `HABITABLE (TECHNICALLY)` |
 | 36 | 2026-12-19 | [**DRENORAS 293B**](archive/2026-12-19.svg) | Cloud Kingdom | `DENIED` |
 | 35 | 2026-12-18 | [**ZIMVAHAE**](archive/2026-12-18.svg) | Iron Swamp | `PENDING VIBES CHECK` |
 | 34 | 2026-12-17 | [**SETHY-II**](archive/2026-12-17.svg) | Moss World | `QUARANTINED` |
