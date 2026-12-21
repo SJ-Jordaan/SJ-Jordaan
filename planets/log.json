@@ -250,5 +250,12 @@
   "name": "THIOTEEXU 506B",
   "class": "Gas Giant",
   "stamp": "HABITABLE (TECHNICALLY)"
+ },
+ {
+  "date": "2026-12-21",
+  "bulletin": 38,
+  "name": "PROZOS-IV",
+  "class": "Chrome Sea",
+  "stamp": "APPROVED"
  }
 ]

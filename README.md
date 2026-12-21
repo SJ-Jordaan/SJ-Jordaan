@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-20.svg" width="840" alt="Survey bulletin: THIOTEEXU 506B, class: Gas Giant. Inhabitants: none, officially. Advisory: Bring a jacket. And a second, smaller jacket.">
+  <img src="planets/archive/2026-12-21.svg" width="840" alt="Survey bulletin: PROZOS-IV, class: Chrome Sea. Inhabitants: eleven stone choirs who file formal complaints about the sun. Advisory: Do not answer the humming.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
