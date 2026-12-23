@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 40 | 2026-12-23 | [**THOXGLOTHVUN-III**](archive/2026-12-23.svg) | Cloud Kingdom | `UNDER REVIEW` |
 | 39 | 2026-12-22 | [**ZAELSURQUAUS-III**](archive/2026-12-22.svg) | Chrome Sea | `APPROVED` |
 | 38 | 2026-12-21 | [**PROZOS-IV**](archive/2026-12-21.svg) | Chrome Sea | `APPROVED` |
 | 37 | 2026-12-20 | [**THIOTEEXU 506B**](archive/2026-12-20.svg) | Gas Giant | `HABITABLE (TECHNICALLY)` |

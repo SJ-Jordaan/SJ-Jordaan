@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-22.svg" width="840" alt="Survey bulletin: ZAELSURQUAUS-III, class: Chrome Sea. Inhabitants: a quiet majority of sentient umbrellas who hum in B-flat. Advisory: Do not mention the previous survey team.">
+  <img src="planets/archive/2026-12-23.svg" width="840" alt="Survey bulletin: THOXGLOTHVUN-III, class: Cloud Kingdom. Inhabitants: eleven jellyfish with opinions, presumed friendly. Advisory: The locals will try to give you a hat. Accept the hat.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
