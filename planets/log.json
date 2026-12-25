@@ -278,5 +278,12 @@
   "name": "NULAE 106B",
   "class": "Ice Cathedral",
   "stamp": "HABITABLE (TECHNICALLY)"
+ },
+ {
+  "date": "2026-12-25",
+  "bulletin": 42,
+  "name": "NYMHILKUN 450B",
+  "class": "Gas Giant",
+  "stamp": "UNDER REVIEW"
  }
 ]

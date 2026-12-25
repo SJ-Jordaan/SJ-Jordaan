@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-24.svg" width="840" alt="Survey bulletin: NULAE 106B, class: Ice Cathedral. Inhabitants: a disputed number of tax inspectors, presumed friendly. Advisory: Safe for tourism, unsafe for sincerity.">
+  <img src="planets/archive/2026-12-25.svg" width="840" alt="Survey bulletin: NYMHILKUN 450B, class: Gas Giant. Inhabitants: a single enormous mushroom that is, we think, a landlord. Advisory: Do not answer the humming.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·
