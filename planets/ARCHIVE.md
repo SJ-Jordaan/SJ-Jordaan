@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 43 | 2026-12-26 | [**SAUVEE PRIME**](archive/2026-12-26.svg) | Chrome Sea | `DO NOT LAND` |
 | 42 | 2026-12-25 | [**NYMHILKUN 450B**](archive/2026-12-25.svg) | Gas Giant | `UNDER REVIEW` |
 | 41 | 2026-12-24 | [**NULAE 106B**](archive/2026-12-24.svg) | Ice Cathedral | `HABITABLE (TECHNICALLY)` |
 | 40 | 2026-12-23 | [**THOXGLOTHVUN-III**](archive/2026-12-23.svg) | Cloud Kingdom | `UNDER REVIEW` |

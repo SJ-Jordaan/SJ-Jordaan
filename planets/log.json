@@ -285,5 +285,12 @@
   "name": "NYMHILKUN 450B",
   "class": "Gas Giant",
   "stamp": "UNDER REVIEW"
+ },
+ {
+  "date": "2026-12-26",
+  "bulletin": 43,
+  "name": "SAUVEE PRIME",
+  "class": "Chrome Sea",
+  "stamp": "DO NOT LAND"
  }
 ]
