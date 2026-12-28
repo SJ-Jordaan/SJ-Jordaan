@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 45 | 2026-12-28 | [**GLEXAIOMZAUS 892B**](archive/2026-12-28.svg) | Violet Archive | `DENIED` |
 | 44 | 2026-12-27 | [**XONNIOXYTH**](archive/2026-12-27.svg) | Unconfirmed | `LOST AGAIN` |
 | 43 | 2026-12-26 | [**SAUVEE PRIME**](archive/2026-12-26.svg) | Chrome Sea | `DO NOT LAND` |
 | 42 | 2026-12-25 | [**NYMHILKUN 450B**](archive/2026-12-25.svg) | Gas Giant | `UNDER REVIEW` |
