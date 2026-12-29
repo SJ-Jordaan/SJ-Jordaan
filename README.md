@@ -9,7 +9,7 @@
 
 <!-- PLANET:START -->
 <p align="center">
-  <img src="planets/archive/2026-12-28.svg" width="840" alt="Survey bulletin: GLEXAIOMZAUS 892B, class: Violet Archive. Inhabitants: an unknown number of monks who are also weather, presumed friendly. Advisory: Do not answer the humming.">
+  <img src="planets/archive/2026-12-29.svg" width="840" alt="Survey bulletin: SUVAX 736B, class: Lava Garden. Inhabitants: a quiet majority of low-voltage ghosts who have already surveyed us. Advisory: Bring a jacket. And a second, smaller jacket.">
 </p>
 <p align="center"><sub>
   🛰️ The <b>Outer Survey Office</b> catalogues one new world every day at 00:07 UTC ·

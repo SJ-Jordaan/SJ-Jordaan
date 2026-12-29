@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 46 | 2026-12-29 | [**SUVAX 736B**](archive/2026-12-29.svg) | Lava Garden | `LOST AGAIN` |
 | 45 | 2026-12-28 | [**GLEXAIOMZAUS 892B**](archive/2026-12-28.svg) | Violet Archive | `DENIED` |
 | 44 | 2026-12-27 | [**XONNIOXYTH**](archive/2026-12-27.svg) | Unconfirmed | `LOST AGAIN` |
 | 43 | 2026-12-26 | [**SAUVEE PRIME**](archive/2026-12-26.svg) | Chrome Sea | `DO NOT LAND` |
