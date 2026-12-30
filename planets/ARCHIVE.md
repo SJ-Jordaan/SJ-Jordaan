@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 47 | 2026-12-30 | [**GLARXAEMTHIOL**](archive/2026-12-30.svg) | Cloud Kingdom | `APPROVED` |
 | 46 | 2026-12-29 | [**SUVAX 736B**](archive/2026-12-29.svg) | Lava Garden | `LOST AGAIN` |
 | 45 | 2026-12-28 | [**GLEXAIOMZAUS 892B**](archive/2026-12-28.svg) | Violet Archive | `DENIED` |
 | 44 | 2026-12-27 | [**XONNIOXYTH**](archive/2026-12-27.svg) | Unconfirmed | `LOST AGAIN` |
