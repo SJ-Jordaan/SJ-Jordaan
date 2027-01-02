@@ -4,6 +4,7 @@ Every world catalogued so far, newest first.
 
 | No. | Date | Designation | Class | Status |
 |---:|---|---|---|---|
+| 50 | 2027-01-02 | [**NYMVOM-V**](archive/2027-01-02.svg) | Coral Shelf | `LOST AGAIN` |
 | 49 | 2027-01-01 | [**DRULGLAURQUAER MINOR**](archive/2027-01-01.svg) | Violet Archive | `LOST AGAIN` |
 | 48 | 2026-12-31 | [**HIORAYMZAEL MINOR**](archive/2026-12-31.svg) | Ice Cathedral | `FILED` |
 | 47 | 2026-12-30 | [**GLARXAEMTHIOL**](archive/2026-12-30.svg) | Cloud Kingdom | `APPROVED` |
